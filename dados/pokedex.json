@@ -1,0 +1,484 @@
+{
+  "pokemon": [
+    {
+      "nome": "Mew",
+      "tipo": "PSIQUICO",
+      "hp": 110,
+      "ataque": 90,
+      "defesa": 90,
+      "velocidade": 100,
+      "ataque_especial": 90,
+      "defesa_especial": 90,
+      "ataques": [
+        {
+          "nome": "Psiquico",
+          "dano": 80,
+          "precisao": 90
+        },
+        {
+          "nome": "Esfera de aura",
+          "dano": 75,
+          "precisao": 95
+        },
+        {
+          "nome": "Bola sombria",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Raio de gelo",
+          "dano": 65,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Arceus",
+      "tipo": "NORMAL",
+      "hp": 130,
+      "ataque": 100,
+      "defesa": 100,
+      "velocidade": 95,
+      "ataque_especial": 100,
+      "defesa_especial": 100,
+      "ataques": [
+        {
+          "nome": "Julgamento",
+          "dano": 90,
+          "precisao": 85
+        },
+        {
+          "nome": "Terremoto",
+          "dano": 80,
+          "precisao": 95
+        },
+        {
+          "nome": "Hiper-raio",
+          "dano": 95,
+          "precisao": 75
+        },
+        {
+          "nome": "Velocidade extrema",
+          "dano": 60,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Giratina",
+      "tipo": "FANTASMA",
+      "hp": 130,
+      "ataque": 100,
+      "defesa": 95,
+      "velocidade": 85,
+      "ataque_especial": 100,
+      "defesa_especial": 95,
+      "ataques": [
+        {
+          "nome": "Golpe sombrio",
+          "dano": 80,
+          "precisao": 90
+        },
+        {
+          "nome": "Meteoro do dragao",
+          "dano": 90,
+          "precisao": 80
+        },
+        {
+          "nome": "Pulso do dragao",
+          "dano": 75,
+          "precisao": 100
+        },
+        {
+          "nome": "Ataque furtivo",
+          "dano": 60,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Dialga",
+      "tipo": "DRAGAO",
+      "hp": 120,
+      "ataque": 95,
+      "defesa": 100,
+      "velocidade": 85,
+      "ataque_especial": 105,
+      "defesa_especial": 100,
+      "ataques": [
+        {
+          "nome": "Rugido do tempo",
+          "dano": 95,
+          "precisao": 75
+        },
+        {
+          "nome": "Canhao de flash",
+          "dano": 80,
+          "precisao": 90
+        },
+        {
+          "nome": "Meteoro do dragao",
+          "dano": 90,
+          "precisao": 80
+        },
+        {
+          "nome": "Poder da terra",
+          "dano": 70,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Palkia",
+      "tipo": "AGUA",
+      "hp": 115,
+      "ataque": 95,
+      "defesa": 90,
+      "velocidade": 100,
+      "ataque_especial": 105,
+      "defesa_especial": 95,
+      "ataques": [
+        {
+          "nome": "Corte espacial",
+          "dano": 80,
+          "precisao": 90
+        },
+        {
+          "nome": "Hidrobomba",
+          "dano": 90,
+          "precisao": 80
+        },
+        {
+          "nome": "Meteoro do dragao",
+          "dano": 90,
+          "precisao": 80
+        },
+        {
+          "nome": "Poder da joia",
+          "dano": 70,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Ultra Necrozma",
+      "tipo": "PSIQUICO",
+      "hp": 105,
+      "ataque": 105,
+      "defesa": 85,
+      "velocidade": 100,
+      "ataque_especial": 105,
+      "defesa_especial": 85,
+      "ataques": [
+        {
+          "nome": "Geiser de fotons",
+          "dano": 90,
+          "precisao": 85
+        },
+        {
+          "nome": "Laser prismatico",
+          "dano": 85,
+          "precisao": 90
+        },
+        {
+          "nome": "Pulso do dragao",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Terremoto",
+          "dano": 75,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Eternatus",
+      "tipo": "DRAGAO",
+      "hp": 135,
+      "ataque": 90,
+      "defesa": 100,
+      "velocidade": 95,
+      "ataque_especial": 95,
+      "defesa_especial": 100,
+      "ataques": [
+        {
+          "nome": "Eternabeam",
+          "dano": 95,
+          "precisao": 75
+        },
+        {
+          "nome": "Canhao de dinamax",
+          "dano": 80,
+          "precisao": 90
+        },
+        {
+          "nome": "Bomba de lodo",
+          "dano": 65,
+          "precisao": 100
+        },
+        {
+          "nome": "Lanca-chamas",
+          "dano": 70,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Zygarde",
+      "tipo": "TERRA",
+      "hp": 130,
+      "ataque": 95,
+      "defesa": 100,
+      "velocidade": 90,
+      "ataque_especial": 90,
+      "defesa_especial": 95,
+      "ataques": [
+        {
+          "nome": "Mil flechas",
+          "dano": 75,
+          "precisao": 100
+        },
+        {
+          "nome": "Forca central",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Furia do dragao",
+          "dano": 60,
+          "precisao": 100
+        },
+        {
+          "nome": "Terremoto",
+          "dano": 80,
+          "precisao": 90
+        }
+      ]
+    },
+    {
+      "nome": "Tapu Koko",
+      "tipo": "ELETRICO",
+      "hp": 100,
+      "ataque": 100,
+      "defesa": 85,
+      "velocidade": 110,
+      "ataque_especial": 95,
+      "defesa_especial": 85,
+      "ataques": [
+        {
+          "nome": "Trovao",
+          "dano": 90,
+          "precisao": 80
+        },
+        {
+          "nome": "Passaro bravo",
+          "dano": 85,
+          "precisao": 85
+        },
+        {
+          "nome": "Loucura da natureza",
+          "dano": 75,
+          "precisao": 95
+        },
+        {
+          "nome": "Troca volt",
+          "dano": 65,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Pikachu",
+      "tipo": "ELETRICO",
+      "hp": 90,
+      "ataque": 80,
+      "defesa": 70,
+      "velocidade": 100,
+      "ataque_especial": 80,
+      "defesa_especial": 70,
+      "ataques": [
+        {
+          "nome": "Investida do trovao",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Trovao",
+          "dano": 90,
+          "precisao": 75
+        },
+        {
+          "nome": "Cauda de ferro",
+          "dano": 80,
+          "precisao": 80
+        },
+        {
+          "nome": "Surfe",
+          "dano": 75,
+          "precisao": 95
+        }
+      ]
+    },
+    {
+      "nome": "Greninja",
+      "tipo": "AGUA",
+      "hp": 100,
+      "ataque": 95,
+      "defesa": 80,
+      "velocidade": 115,
+      "ataque_especial": 100,
+      "defesa_especial": 80,
+      "ataques": [
+        {
+          "nome": "Hidrobomba",
+          "dano": 90,
+          "precisao": 80
+        },
+        {
+          "nome": "Golpe de lixo",
+          "dano": 75,
+          "precisao": 95
+        },
+        {
+          "nome": "Corte noturno",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Raio de gelo",
+          "dano": 75,
+          "precisao": 95
+        }
+      ]
+    },
+    {
+      "nome": "Gengar",
+      "tipo": "FANTASMA",
+      "hp": 95,
+      "ataque": 80,
+      "defesa": 75,
+      "velocidade": 110,
+      "ataque_especial": 105,
+      "defesa_especial": 80,
+      "ataques": [
+        {
+          "nome": "Bola sombria",
+          "dano": 80,
+          "precisao": 90
+        },
+        {
+          "nome": "Bomba de lodo",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Explosao focalizada",
+          "dano": 95,
+          "precisao": 70
+        },
+        {
+          "nome": "Raio",
+          "dano": 75,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Mewtwo",
+      "tipo": "PSIQUICO",
+      "hp": 115,
+      "ataque": 100,
+      "defesa": 85,
+      "velocidade": 115,
+      "ataque_especial": 110,
+      "defesa_especial": 85,
+      "ataques": [
+        {
+          "nome": "Golpe psiquico",
+          "dano": 85,
+          "precisao": 90
+        },
+        {
+          "nome": "Esfera de aura",
+          "dano": 80,
+          "precisao": 95
+        },
+        {
+          "nome": "Bola sombria",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Raio de gelo",
+          "dano": 70,
+          "precisao": 100
+        }
+      ]
+    },
+    {
+      "nome": "Rayquaza",
+      "tipo": "DRAGAO",
+      "hp": 120,
+      "ataque": 105,
+      "defesa": 90,
+      "velocidade": 95,
+      "ataque_especial": 105,
+      "defesa_especial": 90,
+      "ataques": [
+        {
+          "nome": "Ascensao do dragao",
+          "dano": 90,
+          "precisao": 90
+        },
+        {
+          "nome": "Furia do dragao",
+          "dano": 60,
+          "precisao": 100
+        },
+        {
+          "nome": "Meteoro do dragao",
+          "dano": 90,
+          "precisao": 80
+        },
+        {
+          "nome": "Terremoto",
+          "dano": 80,
+          "precisao": 95
+        }
+      ]
+    },
+    {
+      "nome": "Charizard",
+      "tipo": "FOGO",
+      "hp": 105,
+      "ataque": 90,
+      "defesa": 85,
+      "velocidade": 95,
+      "ataque_especial": 100,
+      "defesa_especial": 85,
+      "ataques": [
+        {
+          "nome": "Queimadura explosiva",
+          "dano": 90,
+          "precisao": 85
+        },
+        {
+          "nome": "Pulso do dragao",
+          "dano": 70,
+          "precisao": 100
+        },
+        {
+          "nome": "Ataque aereo",
+          "dano": 75,
+          "precisao": 95
+        },
+        {
+          "nome": "Lanca-chamas",
+          "dano": 75,
+          "precisao": 100
+        }
+      ]
+    }
+  ]
+}
