@@ -138,4 +138,10 @@ Rode sempre a partir da **pasta raiz** do projeto.
 
 ## Autores
 
-Projeto desenvolvido para a disciplina de redes de computadores. Preencha aqui o nome dos integrantes e da instituição.
+Projeto desenvolvido para a disciplina de redes de computadores. 
+ | Desenvolvedores |
+ | Gabriel |
+ | Kauan |
+ | Gabriel Koch |
+ | Diego |
+ | Centro Universitário Nobre de Feira de Santana Unifan |
